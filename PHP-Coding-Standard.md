@@ -7,7 +7,7 @@ In the case of PHP, the PHP Framework Interop Group (PHP-FIG) has created a seri
 ## 1. Code Organization
 
 - **PSR-0 Autoloading Standard:** This standard ensures that classes, interfaces, or traits can be loaded automatically by adhering to a specific file and directory structure.
-- **PSR-4 Autoloading Standard:** This is an improved and more flexible version of PSR-0, defining a standardized way to autoload classes from file paths.
+- **PSR-4 Autoloading Standard:** This is an improved and more flexible version of PSR-0, defining a standardized way to autoloading classes from file paths.
 
 ## 2. Code Formatting
 
@@ -18,10 +18,10 @@ In the case of PHP, the PHP Framework Interop Group (PHP-FIG) has created a seri
 ## 3. Coding Best Practices
 
 - **PSR-3 Logger Interface:** This standard provides an interface for logging libraries, allowing interoperability between different logging libraries.
-- **PSR-7 HTTP Message Interface:** This describes a common interface for HTTP messages, both requests, and responses, as per HTTP standards.
+- **PSR-7 HTTP Message Interface:** This describes a common interface for HTTP messages, both requests and responses, as per HTTP standards.
 - **PSR-11 Container Interface:** This defines a standardized interface for dependency injection containers, which are used to manage class dependencies.
 
-In addition to these PSRs, numerous other coding standards should be followed:
+In addition to these PSRs, there are numerous other coding standards that should be followed:
 
 ## 4. Naming Conventions
 
@@ -47,7 +47,7 @@ In addition to these PSRs, numerous other coding standards should be followed:
 
 ## 8. Classes and Methods
 
-- Opening braces for classes and methods must go on the following line, and closing braces must go on the following line after the body.
+- Opening braces for classes and methods must go on the next line, and closing braces must go on the next line after the body.
 - Visibility must be declared on all properties and methods; `abstract` and `final` must be declared before the visibility; `static` must be declared after the visibility.
 
 ## 9. Commenting
@@ -61,7 +61,7 @@ In addition to these PSRs, numerous other coding standards should be followed:
 
 ## Note
 
-Remember, these are standards and best practices, not laws. They should be used to promote consistency across your codebase and can be adapted based on your team's preferences. However, any deviations from the standards should be well-documented and uniformly applied across the codebase.
+Remember, these are standards and best practices, not laws. They should be used to promote consistency across your codebase, and can be adapted based on your team's preferences. However, any deviations from the standards should be well-documented and uniformly applied across the codebase.
 
 ## PHP Code Examples
 
@@ -134,7 +134,7 @@ Avoid exceeding 80 characters where possible. A soft limit of 120 should be obse
 
 ## 8. Keyword and True/False/Null
 
-PHP keywords must be in lowercase. The constants `true`, `false`, and `null` must be in lowercase.
+PHP keywords must be in lower case. The constants `true`, `false`, and `null` must be in lower case.
 
 ```php
 if (true) {
@@ -144,7 +144,7 @@ if (true) {
 
 ## 9. Control Structures
 
-There should be one space after the control structure keyword, a space after the opening parenthesis, and a space before the closing parenthesis.
+There should be one space after the control structure keyword, a space after opening parenthesis, and a space before closing parenthesis.
 
 ```php
 if ($a === $b) {
@@ -164,7 +164,7 @@ echo('Hello, World!');
 
 ## 11. Function and Class Braces
 
-Opening braces for classes and methods must go on the following line, and closing braces must go on the following line after the body.
+Opening braces for classes and methods must go on the next line, and closing braces must go on the next line after the body.
 
 ```php
 class MyClass {
@@ -187,7 +187,7 @@ class MyClass {
 
 ## 13. Constructor Property Promotion
 
-Constructor property promotion must be declared on all properties when using [visibility](https://www.php.net/manual/en/language.oop5.visibility.php).
+When using constructor property promotion, [visibility](https://www.php.net/manual/en/language.oop5.visibility.php) must be declared on all properties.
 
 ```php
 class Point {
@@ -211,7 +211,7 @@ class MyClass {
 
 ## 15. Control Structure Braces
 
-Opening braces for control structures must go on the same line, and the closing brace must go on the following line after the body.
+Opening braces for control structures must go on the same line, and the closing brace must go on the next line after the body.
 
 ```php
 if ($a === $b) {
@@ -392,10 +392,10 @@ $array = [
 
 ## 30. Commenting
 
-Use `//` for single-line comments. Use `/* */` for multi-line comments. Use `/** */` for [PHPDoc](https://docs.phpdoc.org/3.0/guide/getting-started/what-is-a-docblock.html#what-is-a-docblock).
+Use `//` for single line comments. Use `/* */` for multi-line comments. Use `/** */` for [PHPDoc](https://docs.phpdoc.org/3.0/guide/getting-started/what-is-a-docblock.html#what-is-a-docblock).
 
 ```php
-// This is a single-line comment
+// This is a single line comment
 
 /*
 This is a
@@ -410,4 +410,4 @@ multi-line comment
 
 ## Conclusion
 
-These are just examples of following PHP coding standards. It is important to understand these standards and consistently apply them to your entire codebase. Consistency in code makes it easier to read and maintain.
+These are just examples following PHP coding standards. It is important to understand these standards and consistently apply them to your entire codebase. Consistency in code makes it easier to read and maintain.
